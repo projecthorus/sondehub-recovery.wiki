@@ -1,4 +1,4 @@
-_This page is a content-driven mockup of what the Sondehub recovery reporting page should include. Styling and layout is very much up for discussion._
+_This page is a content-driven mockup of what the Sondehub recovery reporting page should include. Styling and layout is very much up for discussion. This follows on from the issue here: https://github.com/projecthorus/sondehub-infra/issues/33_
 
 # You found a Radiosonde!
 Radiosondes are meteorological instruments used to sample the upper atmosphere, providing data that supports atmospheric weather models, and hence weather predictions. They are launched all around the world at regular (often 12 hourly) intervals, and land in all sorts of places!
@@ -41,13 +41,13 @@ _NOTES: This section consists of a small map showing the last observed position 
 ## Step 4 - Recovery Details
 Please provide any additional details about the recovery:
 * Was the recovery successful? YES / NO
+* Did the radiosonde have any extra payloads attached to it? YES / NO
+  * Please provide details of the extra payloads: (Free-text field - optional)
 * Your Name / Callsign: (Free-text field - mandatory)
-* Any recovery notes: (Free-text field - optional)
-* E-Mail Address for contact: (Free-text field - optional)
+* Contact E-Mail: (Free-text field - optional)
+* Any other recovery notes: (Free-text field - optional)
 
-
-## Step 5 - Submission
-(Re-Captcha)
+(Re-Captcha?)
 
 (Submit button)
 
